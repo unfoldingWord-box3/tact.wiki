@@ -1,6 +1,7 @@
-## Creating new Aligner
-1. Preprocess corpus for training data
+## Creating/Training new Aligner
+1. Preprocess corpus for training data, and optional correction corpus
 1. Create phrase table with corpus as training data
+1. Create correctional phrase table with correction corpus
 1. Save phrase table for usage in aligner
 
 ## Using the Aligner
@@ -10,5 +11,5 @@
 
 ## Appending to existing Aligner
 1. Start with previous phrase table
-1. Preprocess new corpus
-1. Append phrase table with new corpus
+1. Preprocess new corpus for training data and corrections
+1. Append phrase table(s) with respective new corpus
