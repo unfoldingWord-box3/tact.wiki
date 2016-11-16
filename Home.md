@@ -1,4 +1,4 @@
-## Status Alpha
+## [ ![Codeship Status for unfoldingWord-dev/tact](https://app.codeship.com/projects/d2282ce0-8d68-0134-e553-0a1d76d80454/status?branch=master)](https://app.codeship.com/projects/184977) Status Alpha
 Due to the regularly evolving codebase, documentation is limited to high level concepts and workflow.
 
 ## Approach (process of elimination)
